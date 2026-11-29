@@ -52,11 +52,6 @@ internal static class LightPlugin
 
     private static string Send(Action<SDK> command, string result)
     {
-        if (!OperatingSystem.IsWindows())
-        {
-            return "The Busylight tools require a Windows agent host.";
-        }
-
         lock (deviceLock)
         {
             sdk ??= new SDK(true);

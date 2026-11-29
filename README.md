@@ -14,7 +14,7 @@ From the project folder in PowerShell 7.4 or newer, run:
 
 The script builds and starts the agent host, waits for it to respond, and starts Agents Playground in the same terminal. Open <http://127.0.0.1:56150> or use the port printed by Playground if the default is busy. Press `Ctrl+C` to stop both.
 
-The launcher needs the .NET 10 SDK and Node.js with `npx`. It uses `Foundry__Endpoint` when set, otherwise it reuses the `endpoint_gpt-5.4-mini` user environment variable from the original console app. Run `az login` if you aren't already signed in with an account that can access the deployment. No tunnel, provisioning, or publishing is needed.
+The launcher needs Windows, the .NET 10 SDK, and Node.js with `npx`. It uses `Foundry__Endpoint` when set, otherwise it reuses the `endpoint_gpt-5.4-mini` user environment variable from the original console app. Run `az login` if you aren't already signed in with an account that can access the deployment. No tunnel, provisioning, or publishing is needed.
 
 Tell the agent to remember a phrase, then ask for it in the same chat and in a new conversation. Only the original conversation for that user should remember it. Try asking for the current UTC time and for sample weather in a city. Sessions are held in memory per channel, tenant, conversation, and sender; they reset when the host restarts and are not shared across instances.
 

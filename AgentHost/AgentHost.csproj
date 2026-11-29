@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
@@ -10,5 +10,7 @@
     <PackageReference Include="Microsoft.Agents.AI.Foundry" Version="1.28.0-preview.261106.1" />
     <PackageReference Include="Azure.Identity" Version="1.21.0" />
     <PackageReference Include="com.plenom.BusylightSDK" Version="4.0.7" ExcludeAssets="contentFiles" />
+    <!-- Override the legacy Newtonsoft.Json version pulled in by the Busylight SDK. -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 </Project>

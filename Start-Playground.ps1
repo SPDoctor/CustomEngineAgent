@@ -37,7 +37,7 @@ $temporaryLog = $null
 $http = [Net.Http.HttpClient]::new()
 $http.Timeout = [TimeSpan]::FromSeconds(1)
 try {
-    $agentProcess = Start-Process -FilePath $dotnet -ArgumentList 'bin\Debug\net10.0\AgentHost.dll' `
+    $agentProcess = Start-Process -FilePath $dotnet -ArgumentList 'bin\Debug\net10.0-windows\AgentHost.dll' `
         -WorkingDirectory $hostDirectory -NoNewWindow -PassThru -Environment @{
             ASPNETCORE_ENVIRONMENT = 'Development'
             DOTNET_ENVIRONMENT = 'Development'
