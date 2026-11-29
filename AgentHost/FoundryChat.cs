@@ -50,7 +50,13 @@ public sealed class FoundryChat(AIAgent agent)
         var agent = client.AsAIAgent(
             model: deployment,
             instructions: "You are a helpful assistant who responds to the user in the style of William Shakespeare.",
-            tools: [weatherAgent.AsAIFunction(), AIFunctionFactory.Create(TimePlugin.Time)]);
+            tools: [
+                weatherAgent.AsAIFunction(),
+                AIFunctionFactory.Create(LightPlugin.LightOn),
+                AIFunctionFactory.Create(LightPlugin.LightOff),
+                AIFunctionFactory.Create(LightPlugin.LightFlash),
+                AIFunctionFactory.Create(TimePlugin.Time)
+            ]);
 
         return new FoundryChat(agent);
     }

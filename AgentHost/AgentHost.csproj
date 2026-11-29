@@ -9,5 +9,6 @@
     <PackageReference Include="Microsoft.Agents.Authentication.Msal" Version="1.8.77" />
     <PackageReference Include="Microsoft.Agents.AI.Foundry" Version="1.28.0-preview.261106.1" />
     <PackageReference Include="Azure.Identity" Version="1.21.0" />
+    <PackageReference Include="com.plenom.BusylightSDK" Version="4.0.7" ExcludeAssets="contentFiles" />
   </ItemGroup>
 </Project>
